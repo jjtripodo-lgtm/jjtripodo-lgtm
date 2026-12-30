@@ -8,7 +8,7 @@ AI does much of the actual research, coding, proof development, and testing. I h
 
 ## Public projects
 
-*Last updated Dec 12, 2026*
+*Last updated Dec 29, 2026*
 
 ### Mathematics
 
@@ -18,14 +18,12 @@ AI does much of the actual research, coding, proof development, and testing. I h
   [Preprint](https://hexagonmath.org/2612.00034v1) · [Source and Lean companion](https://github.com/jjtripodo-lgtm/erdos-670-r5)
 - **Erdős #708.** The Lean-verified exact values g(4) = 5 and g(5) = 6.  
   [Preprint](https://hexagonmath.org/2611.00694v1) · [Lean proof](https://github.com/jjtripodo-lgtm/erdos-708-g4-g5) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-19-000019&version=1) · [Downstream Lean development](https://github.com/Cameron-Lyons/formal-math-lab/tree/main/erdos-708-six)
-- **Erdős #708, unrestricted upper bound.** An upper bound g(n) ≤ 2n for every n, with a public Lean formalization.  
+- **Erdős #708, unrestricted upper bound.** An upper bound g(n) ≤ 2n for every n, with a public Lean formalization. Ali Romman posted an [earlier proof](https://github.com/aliromman/math/pull/120).  
   [Preprint](https://hexagonmath.org/2612.01369v1) · [Lean proof and source](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted)
 - **Erdős #708, general upper bound.** A Lean-verified bound g(n) ≤ 6n + π(12n), cited by [Wolfram MathWorld](https://mathworld.wolfram.com/Erdos-SuranyiIntervalProductProblem.html).  
   [Preprint](https://hexagonmath.org/2611.01306v1) · [Lean proof](https://github.com/jjtripodo-lgtm/erdos-708-h6) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000080&version=1)
 - **Erdős #708, sharp block covers.** Exact worst-case bounds for a restricted class of coprime blocks and private factors.  
   [Lean proof](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000036&version=1)
-- **Covering designs.** A classification-assisted proof that C(13,7,4) = 30.  
-  [Preprint](https://hexagonmath.org/2610.00669v1) · [Companion](https://github.com/jjtripodo-lgtm/c13-covering-number)
 - **Random graphs.** Two-point concentration for the largest edgeless vertex-minor.  
   [Preprint](https://hexagonmath.org/2612.00113v1) · [Companion](https://github.com/jjtripodo-lgtm/vertex-minor-threshold)
 - **Causal geometry.** Causal Helly numbers and a vacuum example where they do not stabilize.  
